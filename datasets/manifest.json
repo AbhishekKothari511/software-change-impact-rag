@@ -1,0 +1,7 @@
+{
+  "reference_repo": "https://github.com/fastapi/full-stack-fastapi-template.git",
+  "scope": "backend/",
+  "pinned_commit_sha": "PASTE_COMMIT_SHA_HERE",
+  "license": "MIT",
+  "notes": "Run `git rev-parse HEAD` inside the cloned template repo and paste the SHA above."
+}

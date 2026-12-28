@@ -1,0 +1,33 @@
+# Secrets & local env
+.env
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local vector indexes & generated embeddings
+*.faiss
+*.npy
+*.npz
+*.pkl
+*.db
+*.sqlite
+indexes/
+chroma_db/
+
+# Cloned target reference repo (keep separate)
+full-stack-fastapi-template/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
