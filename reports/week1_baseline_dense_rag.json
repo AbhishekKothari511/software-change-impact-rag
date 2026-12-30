@@ -1,0 +1,27 @@
+{
+  "method": "A_dense_rag",
+  "commit_sha": "7578e890e346fad139e34ce8900fd6b72ef7ccb1",
+  "embed_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "llm_model": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+  "top_k": 8,
+  "num_cases": 10,
+  "avg_precision": 0.722,
+  "avg_recall": 0.602,
+  "avg_f1": 0.625,
+  "avg_citation_validity": 1.0,
+  "avg_retrieval_latency_s": 0.034,
+  "sample_llm_latency_s_c01": 18.29,
+  "note": "Extracted from Colab notebook outputs in experiments/week1_baseline_dense_rag.ipynb. Full per-case extra_files and per-case latency are saved in Google Drive.",
+  "per_case": [
+    { "case_id": "C01", "precision": 0.8,   "recall": 1.0,   "f1": 0.889, "missed_files": [] },
+    { "case_id": "C02", "precision": 0.5,   "recall": 0.4,   "f1": 0.444, "missed_files": ["backend/app/alembic/env.py", "backend/tests/api/routes/test_items.py", "backend/tests/utils/item.py"] },
+    { "case_id": "C03", "precision": 0.6,   "recall": 0.6,   "f1": 0.6,   "missed_files": ["backend/app/api/deps.py", "backend/tests/api/routes/test_items.py"] },
+    { "case_id": "C04", "precision": 1.0,   "recall": 0.571, "f1": 0.727, "missed_files": ["backend/app/alembic/env.py", "backend/tests/crud/test_user.py", "backend/tests/utils/user.py"] },
+    { "case_id": "C05", "precision": 0.833, "recall": 0.833, "f1": 0.833, "missed_files": ["backend/tests/api/routes/test_login.py"] },
+    { "case_id": "C06", "precision": 0.4,   "recall": 0.667, "f1": 0.5,   "missed_files": ["backend/tests/api/routes/test_items.py"] },
+    { "case_id": "C07", "precision": 1.0,   "recall": 0.25,  "f1": 0.4,   "missed_files": ["backend/app/api/deps.py", "backend/app/api/routes/login.py", "backend/app/crud.py", "backend/app/models.py", "backend/tests/api/routes/test_login.py", "backend/tests/crud/test_user.py"] },
+    { "case_id": "C08", "precision": 1.0,   "recall": 0.75,  "f1": 0.857, "missed_files": ["backend/app/core/config.py"] },
+    { "case_id": "C09", "precision": 0.333, "recall": 0.2,   "f1": 0.25,  "missed_files": ["backend/app/api/deps.py", "backend/app/api/main.py", "backend/app/crud.py", "backend/tests/api/routes/test_private.py"] },
+    { "case_id": "C10", "precision": 0.75,  "recall": 0.75,  "f1": 0.75,  "missed_files": ["backend/app/api/deps.py"] }
+  ]
+}
