@@ -1,7 +1,8 @@
 {
   "reference_repo": "https://github.com/fastapi/full-stack-fastapi-template.git",
   "scope": "backend/",
-  "pinned_commit_sha": "PASTE_COMMIT_SHA_HERE",
+  "pinned_commit_sha": "7578e890e346fad139e34ce8900fd6b72ef7ccb1",
+  "backend_file_count": 41,
   "license": "MIT",
-  "notes": "Run `git rev-parse HEAD` inside the cloned template repo and paste the SHA above."
+  "notes": "Pinned commit from Colab clone of backend/ (41 .py/.md/.json files, excluding caches and .env)."
 }
