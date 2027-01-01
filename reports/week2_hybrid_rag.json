@@ -1,0 +1,42 @@
+{
+  "commit_sha": "7578e890e346fad139e34ce8900fd6b72ef7ccb1",
+  "top_k": 8,
+  "rrf_k": 60,
+  "pool_k": 30,
+  "note": "Extracted from executed Colab notebook outputs in experiments/week2_hybrid_and_graph.ipynb. Full week2_graph.json and per-case extra_files are saved in Google Drive.",
+  "methods": {
+    "A_dense_rag": {
+      "avg_precision": 0.722,
+      "avg_recall": 0.602,
+      "avg_f1": 0.625,
+      "avg_citation_validity": 1.0,
+      "avg_latency_s": 0.0914
+    },
+    "bm25_only": {
+      "avg_precision": 0.468,
+      "avg_recall": 0.420,
+      "avg_f1": 0.433,
+      "avg_citation_validity": 1.0,
+      "avg_latency_s": 0.0031
+    },
+    "B_hybrid_rrf": {
+      "avg_precision": 0.688,
+      "avg_recall": 0.581,
+      "avg_f1": 0.615,
+      "avg_citation_validity": 1.0,
+      "avg_latency_s": 0.0403,
+      "per_case": [
+        { "case_id": "C01", "dense_f1": 0.889, "hybrid_f1": 0.750, "delta": -0.139, "hybrid_missed": ["backend/app/models.py"] },
+        { "case_id": "C02", "dense_f1": 0.444, "hybrid_f1": 0.667, "delta":  0.223, "hybrid_missed": ["backend/app/alembic/env.py", "backend/tests/utils/item.py"] },
+        { "case_id": "C03", "dense_f1": 0.600, "hybrid_f1": 0.400, "delta": -0.200, "hybrid_missed": ["backend/app/api/deps.py", "backend/app/crud.py", "backend/tests/api/routes/test_items.py"] },
+        { "case_id": "C04", "dense_f1": 0.727, "hybrid_f1": 0.727, "delta":  0.000, "hybrid_missed": ["backend/app/alembic/env.py", "backend/tests/crud/test_user.py", "backend/tests/utils/user.py"] },
+        { "case_id": "C05", "dense_f1": 0.833, "hybrid_f1": 0.667, "delta": -0.166, "hybrid_missed": ["backend/app/models.py", "backend/tests/api/routes/test_users.py"] },
+        { "case_id": "C06", "dense_f1": 0.500, "hybrid_f1": 0.571, "delta":  0.071, "hybrid_missed": ["backend/tests/api/routes/test_items.py"] },
+        { "case_id": "C07", "dense_f1": 0.400, "hybrid_f1": 0.364, "delta": -0.036, "hybrid_missed": ["backend/app/api/deps.py", "backend/app/api/routes/login.py", "backend/app/crud.py", "backend/app/models.py", "backend/tests/api/routes/test_login.py", "backend/tests/crud/test_user.py"] },
+        { "case_id": "C08", "dense_f1": 0.857, "hybrid_f1": 0.857, "delta":  0.000, "hybrid_missed": ["backend/app/core/config.py"] },
+        { "case_id": "C09", "dense_f1": 0.250, "hybrid_f1": 0.400, "delta":  0.150, "hybrid_missed": ["backend/app/api/deps.py", "backend/app/crud.py", "backend/tests/api/routes/test_private.py"] },
+        { "case_id": "C10", "dense_f1": 0.750, "hybrid_f1": 0.750, "delta":  0.000, "hybrid_missed": ["backend/app/api/deps.py"] }
+      ]
+    }
+  }
+}

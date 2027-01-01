@@ -1,0 +1,39 @@
+{
+  "commit_sha": "7578e890e346fad139e34ce8900fd6b72ef7ccb1",
+  "num_nodes": 40,
+  "num_edges": 101,
+  "edge_type_counts": {
+    "IMPORTS": 75,
+    "USES": 19,
+    "CALLS": 36,
+    "TESTED_BY": 25
+  },
+  "uncertain_edges": 1,
+  "verified_sample_edges": {
+    "backend/app/api/routes/items.py": [
+      { "target": "backend/app/api/deps.py", "types": ["IMPORTS", "USES"], "lines": [7, 15, 49], "confidence": "certain" },
+      { "target": "backend/app/models.py", "types": ["IMPORTS", "USES", "CALLS"], "lines": [8, 13, 22], "confidence": "certain" }
+    ],
+    "backend/app/api/routes/users.py": [
+      { "target": "backend/app/api/deps.py", "types": ["IMPORTS", "USES"], "lines": [8, 34, 37], "confidence": "certain" },
+      { "target": "backend/app/core/config.py", "types": ["IMPORTS"], "lines": [13], "confidence": "certain" },
+      { "target": "backend/app/core/security.py", "types": ["IMPORTS", "CALLS"], "lines": [14, 110, 117], "confidence": "certain" },
+      { "target": "backend/app/crud.py", "types": ["IMPORTS", "CALLS"], "lines": [7, 61, 68], "confidence": "certain" },
+      { "target": "backend/app/models.py", "types": ["IMPORTS", "USES", "CALLS"], "lines": [15, 35, 42], "confidence": "certain" },
+      { "target": "backend/app/utils.py", "types": ["IMPORTS", "CALLS"], "lines": [27, 70, 73], "confidence": "certain" }
+    ],
+    "backend/app/api/routes/login.py": [
+      { "target": "backend/app/api/deps.py", "types": ["IMPORTS", "USES"], "lines": [9, 25, 46], "confidence": "certain" },
+      { "target": "backend/app/core/config.py", "types": ["IMPORTS"], "lines": [11], "confidence": "certain" },
+      { "target": "backend/app/core/security.py", "types": ["IMPORTS", "CALLS"], "lines": [10, 39], "confidence": "certain" },
+      { "target": "backend/app/crud.py", "types": ["IMPORTS", "CALLS"], "lines": [8, 30, 58], "confidence": "certain" },
+      { "target": "backend/app/models.py", "types": ["IMPORTS", "USES"], "lines": [12, 26, 38], "confidence": "certain" },
+      { "target": "backend/app/utils.py", "types": ["IMPORTS", "CALLS"], "lines": [13, 63, 64], "confidence": "certain" }
+    ],
+    "backend/app/api/routes/private.py": [
+      { "target": "backend/app/api/deps.py", "types": ["IMPORTS", "USES"], "lines": [6, 24], "confidence": "certain" },
+      { "target": "backend/app/core/security.py", "types": ["IMPORTS", "CALLS"], "lines": [7, 32], "confidence": "certain" },
+      { "target": "backend/app/models.py", "types": ["IMPORTS", "USES"], "lines": [8, 23, 29], "confidence": "certain" }
+    ]
+  }
+}
